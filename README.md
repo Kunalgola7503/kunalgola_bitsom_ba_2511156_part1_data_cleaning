@@ -91,21 +91,3 @@ Full breakdowns are in [`outputs/data_quality_report.xlsx`](outputs/data_quality
 | `screenshots/pivot_summary_1.png` | Sales & Profit by Region pivot |
 | `screenshots/pivot_summary_2.png` | Monthly Sales Trend pivot |
 
-## Repository Structure
-
-```
-part1_data_cleaning/
-├── data/
-│   ├── raw_orders.xlsx
-│   └── cleaned_orders.xlsx
-├── outputs/
-│   ├── data_quality_report.xlsx
-│   ├── pivot_summary.xlsx
-│   └── cleaning_log.md
-├── screenshots/
-│   ├── raw_data_preview.png
-│   ├── cleaned_data_preview.png
-│   ├── pivot_summary_1.png
-│   └── pivot_summary_2.png
-└── README.md
-```
